@@ -38,7 +38,7 @@ I help teams adopt practical AI workflows, especially around **GitHub Copilot**,
 | [`visuals-mcp`](https://github.com/harrybin/visuals-mcp) | MCP server for interactive visualizations such as tables, charts, trees and master-detail views |
 | [`presentations`](https://github.com/harrybin/presentations) | Public conference talks and workshop decks around Copilot, AI, Dev Containers and frontend topics |
 | [`harrybin.github.io`](https://github.com/harrybin/harrybin.github.io) | My developer blog with articles on GitHub Copilot, React, AI workflows and speaking updates |
-| [`react-common`](https://github.com/harrybin/react-common) | Reusable React utilities and shared frontend building blocks *(outdating)* |
+| [`copilot-request-log-tools`](https://github.com/harrybin/copilot-request-log-tools) | VS Code extension for formatting and syntax highlighting of GitHub Copilot request log files |
 
 ## Speaking & community
 
