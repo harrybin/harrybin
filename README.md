@@ -28,6 +28,7 @@ I help teams adopt practical AI workflows, especially around **GitHub Copilot**,
 - 🧩 MCP tooling and interactive developer experiences
 - ⚛️ React, TypeScript and scalable frontend architecture
 - ☁️ Cloud applications and microservice-based systems
+- 🖨️ 3D printing and maker projects
 - 🧪 Test automation with Playwright
 - 🎤 Talks, workshops, coaching and knowledge sharing
 
