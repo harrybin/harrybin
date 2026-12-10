@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://harrybin.de/assets/logo.png" alt="Harald Binkle logo" width="112" height="112" />
+  <img src="https://harrybin.de/assets/logo-ai.svg" alt="Harald Binkle logo" width="112" height="112" />
 
   # Harald Binkle
 
