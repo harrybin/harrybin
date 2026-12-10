@@ -18,9 +18,9 @@
 
 ## About me
 
-I am a fullstack developer, consultant and trainer from Germany with a strong focus on frontend architecture, cloud-native software delivery and developer productivity.
+I am a **Tech Lead, consultant and trainer** with extensive experience across software development, architecture, project leadership, product responsibility and DevOps. Over two decades, I have helped teams build and modernize applications across consumer, B2B and enterprise environments.
 
-I help teams adopt practical AI workflows, especially around **GitHub Copilot**, **AI agents**, **Model Context Protocol**, **React**, **TypeScript** and **DevOps**.
+My current focus is **GitHub Copilot**: enabling teams and developers to adopt AI-assisted software delivery, strengthen engineering practices and use Copilot effectively across VS Code, the CLI and GitHub. I combine hands-on technical leadership with practical training, workshops and coaching on Copilot, AI agents, React, TypeScript and cloud-native development.
 
 ## Current focus
 
