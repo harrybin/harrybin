@@ -36,6 +36,7 @@ I help teams adopt practical AI workflows, especially around **GitHub Copilot**,
 
 | Project | What it highlights |
 | --- | --- |
+| [`LearnOnTheRoad`](https://github.com/harrybin/LearnOnTheRoad) | Mobile-friendly learning app for certificate preparation while on the road |
 | [`visuals-mcp`](https://github.com/harrybin/visuals-mcp) | MCP server for interactive visualizations such as tables, charts, trees and master-detail views |
 | [`presentations`](https://github.com/harrybin/presentations) | Public conference talks and workshop decks around Copilot, AI, Dev Containers and frontend topics |
 | [`harrybin.github.io`](https://github.com/harrybin/harrybin.github.io) | My developer blog with articles on GitHub Copilot, React, AI workflows and speaking updates |
